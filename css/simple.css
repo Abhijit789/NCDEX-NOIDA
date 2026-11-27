@@ -1,0 +1,17 @@
+#heading{
+    background-color: pink;
+    color: blue;
+}
+
+.heading{
+    background-color: blue;
+    color: pink;
+}
+
+h5{
+    color: brown;
+}
+
+*{
+    background-color: yellow;
+}

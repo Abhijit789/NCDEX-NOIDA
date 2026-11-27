@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            border: 1px solid;
+            height: 100vh;
+        }
+        .ele{
+            height: 100px;
+            width: 100px;
+            border:1px solid;
+            display: inline-block;
+            text-align: center;
+            line-height: 100px;
+            box-sizing: border-box;
+            margin-left: -4px;
+        }
+        #child1{
+            position: relative;
+            top: 100px;
+            /* left:100px; */
+        }
+        #child2{
+            position: absolute;
+            background-color: orange;
+            /* top: 100px; */
+            /* right: 100px; */
+            /* bottom: 100px; */
+            z-index: 9999;
+
+        }
+        #child3{
+            position: absolute;
+            z-index: 99999;
+            background-color: red;
+        }
+        #child4{
+            position: absolute;
+            z-index: 999999;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <!-- 1.static default position -->
+     <!--2.Relative position -->
+     <!-- 3.Absolute position -->
+      <!-- 4.Sticky position -->
+       <!-- 5.Fixed Position -->
+        <!-- 1.relative position : The element can take the reference from current position -->
+         <div class="ele" id="child1">CHILD1</div>
+         <div class="ele" id="child2">CHILD2</div>
+         <div class="ele" id="child3">CHILD3</div>
+         <div class="ele" id="child4">CHILD4</div>
+</body>
+</html>

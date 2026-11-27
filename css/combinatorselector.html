@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* div>p{
+            color: white;
+            background-color: red;
+        } */
+        /* #parent>#child{
+            background-color: blue;
+            color: yellow;
+        } */
+        /* .parent>.child{
+            background-color: hotpink;
+            color: white;
+        } */
+
+        /* h2+h3+h4+h5{
+            color:aqua;
+        } */
+
+        #child1~p{
+            color: red;
+
+        }
+
+
+        .grandParent .parent .child .grandchild{
+            background-color: yellow;
+            color: green;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- child selector -->
+     <!-- <div class="parent" id="parent">
+        <p class="child" id="child">Para from div father</p>
+     </div>
+        <p class="child" id="child">Para from outside div father</p> -->
+
+    
+    <!-- Adjacent sibling -->
+     <!-- <h2>Elder Brother A</h2>
+     <h3>Elder Brother B</h3>
+     <h4>Elder Brother C</h4>
+     <h5>Elder Brother D</h5> -->
+
+
+     <!-- General Sibling selector -->
+
+     <!-- <div>
+        <p class="child" id="child1">CHILD 1</p>
+        <p class="child" id="child2">CHILD 2</p>
+        <p class="child" id="child3">CHILD 3</p>
+     </div> -->
+
+
+     <!-- grouping selector -->
+
+     <div class="grandParent">
+        <div class="parent">
+            <div class="child">
+                <div class="grandchild">Grand Child</div>
+            </div>
+        </div>
+     </div>
+
+
+</body>
+</html>
