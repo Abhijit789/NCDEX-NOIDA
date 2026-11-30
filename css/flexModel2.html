@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            height: 500px;
+            width: 500px;
+            border: 1px solid;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 20px auto;
+
+        }
+        .child{
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            line-height: 100px;
+            border: 1px solid;
+
+        }
+        #child2{
+            order: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child" id="child1">BOX-1</div>
+        <div class="child" id="child2">BOX-2</div>
+        <div class="child" id="child3">BOX-3</div>
+        <div class="child" id="child4">BOX-4</div>
+    </div>
+</body>
+</html>
