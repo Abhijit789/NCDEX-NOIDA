@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 500px;
+            width: 500px;
+            border: 1px solid;
+            margin: 50px auto;
+            display: flex;
+
+
+        }
+        #container1{
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px 10px;
+        }
+        #container2{
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        }
+        #container3{
+            /* case no - 1 */
+            /* flex-wrap: wrap;
+            flex-direction: row; */
+            /* case no - 2 */
+            /* flex-wrap: wrap;
+            flex-direction: row-reverse; */
+            /* case no - 3 */
+            /* flex-wrap: wrap-reverse;
+            flex-direction: row; */
+            /* case no - 4 */
+            /* flex-direction: row-reverse;
+            flex-wrap: wrap-reverse; */
+
+            /* case no -1 column */
+            /* flex-direction: column;
+            flex-wrap: wrap; */
+            /* case no -2  */
+            /* flex-direction: column;
+            flex-wrap: wrap-reverse; */
+            /* case no - 3 */
+            /* flex-direction: column-reverse;
+            flex-wrap: wrap; */
+            /* case no -4  */
+            flex-direction: column-reverse;
+            flex-wrap: wrap-reverse;
+        }
+        .child{
+            height: 100px;
+            width: 100px;
+            border: 1px solid;
+            
+        }
+        #container4{
+           
+        }
+        #container4>#child1{
+            /* flex-shrink: 0; */
+            /* flex-grow:1 ; */
+            flex-basis: 50px;
+            width: 200px;
+        }
+        #container4>#child2{
+            /* flex-shrink: 2; */
+            /* flex-grow: 1; */
+        }
+        #container4>#child3{
+            /* flex-shrink: 4; */
+            /* flex-grow: 1; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="container1">
+        <div class="child" id="child1">CHILD1</div>
+        <div class="child" id="child2">CHILD2</div>
+        <div class="child" id="child3">CHILD3</div>
+        <div class="child" id="child4">CHILD4</div>
+        <div class="child" id="child5">CHILD5</div>
+        <div class="child" id="child6">CHILD6</div> 
+        <div class="child" id="child7">CHILD7</div>
+        <div class="child" id="child8">CHILD8</div>
+        <div class="child" id="child9">CHILD9</div>
+        <div class="child" id="child10">CHILD10</div>
+        <div class="child" id="child10">CHILD11</div>
+        <div class="child" id="child10">CHILD12</div>
+        <div class="child" id="child10">CHILD13</div>
+        <div class="child" id="child10">CHILD14</div>
+        <div class="child" id="child10">CHILD15</div>
+        <div class="child" id="child10">CHILD16</div>
+    </div>
+    <div class="container" id="container2">
+        <div class="child" id="child1">CHILD1</div>
+        <div class="child" id="child2">CHILD2</div>
+        <div class="child" id="child3">CHILD3</div>
+        <div class="child" id="child4">CHILD4</div>
+        <div class="child" id="child5">CHILD5</div>
+        <div class="child" id="child6">CHILD6</div> 
+        <div class="child" id="child7">CHILD7</div>
+        <div class="child" id="child8">CHILD8</div>
+        <div class="child" id="child9">CHILD9</div>
+        <div class="child" id="child10">CHILD10</div>
+        <div class="child" id="child10">CHILD11</div>
+        <div class="child" id="child10">CHILD12</div>
+        <div class="child" id="child10">CHILD13</div>
+        <div class="child" id="child10">CHILD14</div>
+        <div class="child" id="child10">CHILD15</div>
+        <div class="child" id="child10">CHILD16</div>
+    </div>
+    <div class="container" id="container3">
+        <div class="child" id="child1">CHILD1</div>
+        <div class="child" id="child2">CHILD2</div>
+        <div class="child" id="child3">CHILD3</div>
+        <div class="child" id="child4">CHILD4</div>
+        <div class="child" id="child5">CHILD5</div>
+        <div class="child" id="child6">CHILD6</div> 
+        <div class="child" id="child7">CHILD7</div>
+        <div class="child" id="child8">CHILD8</div>
+        <div class="child" id="child9">CHILD9</div>
+        <div class="child" id="child10">CHILD10</div>
+        <div class="child" id="child10">CHILD11</div>
+        <div class="child" id="child10">CHILD12</div>
+    </div>
+    <div class="container" id="container4">
+        <div class="child" id="child1">CHILD1</div>
+        <div class="child" id="child2">CHILD2</div>
+        <div class="child" id="child3">CHILD3</div>
+        <div class="child" id="child4">CHILD4</div>
+    </div>
+    <div class="container" id="container5">
+        <div class="child" id="child1"></div>
+        <div class="child" id="child2"></div>
+        <div class="child" id="child3"></div>
+        <div class="child" id="child4"></div>
+        <div class="child" id="child5"></div>
+        <div class="child" id="child6"></div>
+        <div class="child" id="child7"></div>
+        <div class="child" id="child8"></div>
+        <div class="child" id="child9"></div>
+        <div class="child" id="child10"></div>
+    </div>
+</body>
+</html>
