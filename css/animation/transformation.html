@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 1px solid;
+            margin: 50px auto;
+
+
+        }
+        #box1{
+            /* transform: rotate(45deg); */
+            /* transform: rotateY(45deg); */
+            /* transform: rotateX(45deg); */
+            /* translate: 200px 300px; */
+            transition: 1s all linear;
+
+        }
+        #box1:hover{
+            border-radius: 40px;
+        }
+        #box2{
+            /* transform: scale(.5); */
+            /* transform: scaleX(.5); */
+            /* transform: scaleY(.5); */
+        }
+        #box3{
+            /* transform: skew(45deg); */
+            /* transform: skewY(45deg); */
+            /* transform: skewX(45deg); */
+
+        }
+        button{
+            border: none;
+            padding: 5px 20px;
+            background-image: linear-gradient(pink,blue,violet);
+            color: white;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px white;
+            transition:2s all linear;
+            /* transition-duration: 2s;
+            transition-property: all;
+            transition-timing-function: linear;
+            transition-delay: 1s; */
+        }
+        button:hover{
+            border-radius: 40px;
+            box-shadow: 0px 0px 5px white,0px 0px 10px white,0px 0px 15px white,0px 0px 20px white, 0px 0px 25px white;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="box" id="box1">BOX1</div>
+    <div class="box" id="box2">BOX2</div>
+    <div class="box" id="box3">BOX3</div>
+    <button>Click</button>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        *{
+            padding: 0px;
+            margin: 0px;box-sizing: border-box;
+        }
+        .container{
+            height: 300px;
+            width: 300px;
+            border: none;
+            margin: 150px auto;
+
+
+        }
+        #ball{
+            height: 50px;
+            width: 50px;
+            border:none;
+            border-radius: 50%;
+            animation-name: slider;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-direction:normal;
+            position: relative;
+            box-shadow: 0px 0px 5px white,0px 0px 10px white,0px 0px 15px white,0px 0px 20px white;
+        }
+        #box{
+            height: 200px;
+            width: 200px;
+            border: 1px solid;
+            border: none;
+            box-shadow: 0px 0px 5px white, 0px 0px 10px white,0px 0px 15px white;
+        }
+        .child{
+            margin:0px 50px;
+        }
+
+        @keyframes slider {
+            0%{
+                top: 0px;
+                left:0px;
+                background-color: red;
+
+            }
+            25%{
+                top: 0px;
+                left: 200px;
+                background-image: linear-gradient(violet,blue,pink);
+            }
+            50%{
+                top: 250px;
+                left: 200px;
+                background-color: yellow;
+            }
+            75%{
+                top: 250px;
+                left: -50px;
+                background-image:linear-gradient(violet,indigo,blue,green,yellow,orange,red) ;
+            }
+            100%{
+                top: 0px;
+                left: -50px;
+                background-color: chartreuse;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child" id="ball"></div>
+        <div class="child" id="box"></div>
+    </div>
+</body>
+</html>

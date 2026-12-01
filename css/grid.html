@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        width:100%;
+        /* height: 500px; */
+        height: 100%;
+        background-color: pink;
+
+        display: grid;
+        grid-template-areas:
+          "header header header header header header"
+          "left menu menu menu menu right"
+          "footer footer footer footer footer footer";
+        gap: 20px 20px;
+        padding: 30px;
+      }
+      .blocks {
+        background-color: rgb(255 255 255);
+        text-align: justify;
+        padding: 20px;
+        /* overflow-y: scroll; */
+      }
+      .blocks:nth-child(1) {
+        grid-area: header;
+      }
+      .blocks:nth-child(2) {
+        grid-area: left;
+      }
+      .blocks:nth-child(3) {
+        grid-area: menu;
+      }
+      .blocks:nth-child(4) {
+        grid-area: right;
+      }
+      .blocks:nth-child(5) {
+        grid-area: footer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="blocks" id="block1">
+        <h2>Time Of India</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam nulla
+          doloribus iusto maxime reprehenderit molestias nam pariatur vero
+          voluptates qui.
+        </p>
+      </div>
+      <div class="blocks" id="block2">
+        <h2>Left Article</h2>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta quia
+          similique accusamus assumenda excepturi veniam adipisci provident
+          illo. Sed at illum sit magni! Repellendus qui ullam eos velit deserunt
+          itaque tempora praesentium nisi, a laudantium voluptate aliquam,
+          corrupti inventore illum quod perspiciatis adipisci. Quam consectetur
+          eveniet veniam soluta deserunt nobis blanditiis atque rem libero sit
+          dolor non cupiditate esse, vitae obcaecati earum et facilis beatae aut
+          nesciunt ratione. Quo magni magnam veritatis voluptas est asperiores,
+          autem aperiam beatae odio incidunt, fugit et hic sapiente facilis
+          dolor minima dignissimos nulla distinctio. Molestiae explicabo,
+          consequuntur inventore consectetur iste sunt reprehenderit quis earum!
+        </p>
+      </div>
+      <div class="blocks" id="block3">
+        <h2>Main Headline</h2>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum
+        eum, commodi animi consequatur itaque soluta sint cupiditate dolores
+        minus modi blanditiis velit sit, quae, enim numquam rem beatae? Vitae
+        perspiciatis quos, magni asperiores tempore repudiandae sit blanditiis
+        libero, voluptates molestiae aliquid vel fugiat. Beatae, voluptatibus.
+        Repellendus nemo autem eum amet, ullam, rem voluptatem consequuntur
+        ratione non nulla quaerat! Quas aut suscipit, sapiente deserunt iure
+        optio eveniet error perspiciatis eaque nesciunt tenetur quam mollitia!
+        Cumque, asperiores at! Dicta aliquid asperiores sapiente enim impedit
+        cupiditate ullam nobis possimus dolor atque magnam earum nesciunt
+        mollitia, placeat at sint unde vero consectetur exercitationem ea
+        voluptatem recusandae totam eius. Nam deleniti sequi sapiente ex
+        explicabo! Ipsam molestias, saepe explicabo odit adipisci natus iusto
+        nobis ut eum commodi tenetur velit blanditiis maxime quos sit vel
+        obcaecati, est veniam. Quasi, consectetur? Sed libero ut mollitia. Totam
+        nobis nihil minus voluptatum fugiat iure enim assumenda optio iusto
+        error ad voluptatibus eos, vel, similique quasi repellat perspiciatis
+        facere, deserunt dolorem aut commodi harum? Cupiditate natus facere eos?
+        At, porro voluptatem perferendis unde minima tenetur officiis eveniet
+        quasi recusandae inventore atque molestias architecto quam ducimus aut
+        quidem expedita aliquid incidunt, dolorum quia iusto maxime. Ipsa cumque
+        exercitationem enim adipisci nam voluptatum ratione doloribus
+        perspiciatis molestias labore. Cumque saepe nam et molestias reiciendis
+        non soluta velit placeat dignissimos. Animi accusantium perspiciatis
+        eaque rem, nostrum qui at voluptatem molestiae ut impedit, tenetur rerum
+        exercitationem! Id itaque cumque, eveniet libero laboriosam eaque ex
+        adipisci magnam nulla officia exercitationem, placeat pariatur illo
+        nesciunt reiciendis quam rerum consequuntur perferendis cupiditate
+        corrupti, voluptatum excepturi! Sequi cum voluptatum dolor ea iusto.
+        Reprehenderit nostrum ad architecto cupiditate excepturi facilis eum
+        tempora, doloremque voluptates recusandae veniam sint tempore placeat.
+        Odit quidem, ipsa quas molestiae, fugiat aspernatur hic eveniet
+        voluptatem eos expedita, iste dolore est laudantium sit quasi itaque
+        rerum.
+      </div>
+      <div class="blocks" id="block4">
+        <h2>Right Article</h2>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam
+          consectetur officiis rem error quaerat, nisi cumque tempore doloremque
+          eaque expedita accusamus provident doloribus ad laborum esse repellat
+          aspernatur! Sequi, ipsum architecto consequatur mollitia eaque esse
+          delectus harum explicabo officiis laboriosam minima impedit expedita,
+          amet perferendis alias maxime doloremque, labore voluptates dolorum
+          blanditiis! Reprehenderit, nesciunt dignissimos modi accusamus odit
+          cum fuga. Dolore, voluptate. Quasi eius sint incidunt, voluptas quas
+          neque quod minima doloribus atque autem expedita voluptate beatae
+          adipisci, veniam id facilis possimus itaque fugiat praesentium est
+          tenetur nisi natus ex! Exercitationem voluptates dolor in consequuntur
+          magni et dignissimos, quisquam voluptatum.
+        </p>
+      </div>
+      <div class="blocks" id="block5">
+         <ul>
+            <li><address>City : Bangalore</address></li>
+            <li><i>Copy@2026</i></li>
+            <li>Phone : 25690</li>
+         </ul>
+      </div>
+    </div>
+  </body>
+</html>
