@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            border-bottom: 1px solid;
+            width: 50%;
+            display: flex;
+            justify-content: space-around;
+            margin: 300px auto;
+        }
+        ul li{
+            margin-left: -15px;
+            border-radius: 50%;
+            list-style: none;
+            height: 50px;
+            width: 50px;
+            margin-bottom: 20px;
+            background-image: repeating-conic-gradient(red 10deg, yellow 20deg,blue 30deg);
+            animation: bounce 0.4s infinite linear alternate;
+        }
+        ul li:nth-child(2){
+            animation-delay: 0.2s;
+        }
+        ul li:nth-child(4){
+            animation-delay: 0.2s;
+        }
+        ul li:nth-child(6){
+            animation-delay: 0.2s;
+        }
+        @keyframes bounce {
+            from{
+                translate: 0px 0px;
+            }to{
+                translate: 0px -150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+</body>
+</html>

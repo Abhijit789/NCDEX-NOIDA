@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 500px;
+            width: 100%;
+            border: 1px solid;
+            background-color: pink;
+            display: flex;
+            justify-content: space-around;
+           
+
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 1px solid;
+            background-color: aqua;
+             margin-top: 50px;
+             text-align: center;
+             line-height: 100px;
+        }
+        /* mobile device */
+        @media (min-width:100px) and (max-width:560px){
+            .container{
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: aqua;
+
+            }
+            .box{
+                background-color: pink;
+            }
+            .box:nth-child(2){
+                display: none;
+            }
+            .box:nth-child(3){
+                display: none;
+            }
+        }
+        /* lablet device */
+        @media (min-width:561px) and (max-width:776px){
+            .container{
+                /* flex-direction: column; */
+                justify-content: center;
+                align-items: center;
+                background-color:black;
+                justify-content: space-around;
+
+            }
+            .box{
+                background-image:linear-gradient(pink,blue,violet);
+                height: 80px;
+                width: 80px;
+                border-radius: 5px;
+                border: none;
+                line-height: 80px;
+            }
+            .box:nth-child(3){
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box" id="box1">BOX1</div>
+        <div class="box" id="box2">BOX2</div>
+        <div class="box" id="box3">BOX3</div>
+    </div>
+</body>
+</html>
