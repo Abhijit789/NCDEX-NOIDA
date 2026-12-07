@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <select name="" id="myCar" onchange="getMycar()">
+        <option value="" disabled selected>Select Your Car</option>
+        <option value="mercedes">Mercedes</option>
+        <option value="lamborghini">Lamborghini</option>
+        <option value="maruti 800">Maruti 800</option>
+        <option value="tata safari">Tata Safari</option>
+    </select>
+    <div id="box"></div>
+    <p id="print"></p>
+
+
+    <script>
+        let myCar=document.getElementById("myCar");
+        console.log(myCar);
+        let print=document.getElementById("print");
+        let box=document.getElementById("box");
+        
+        function getMycar(){
+            let car=myCar.value;
+            if(car==="mercedes"){
+              print.textContent=`Congartulation you selected car is ${car} and it is booked on ${new Date()}`;
+              print.style.color="red"
+              box.style.height="400px";
+              box.style.width="400px";
+              box.style.backgroundImage="url(https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7QAhDgPSfak/v1/-1x-1.jpg)";
+              box.style.backgroundSize="contain";
+              box.style.backgroundRepeat="no-repeat";
+
+              
+            }else if(car==="lamborghini"){
+              print.textContent=`Congartulation you selected car is ${car} and it is booked on ${new Date()}`;
+              print.style.color="red"
+              box.style.height="400px";
+              box.style.width="400px";
+              box.style.backgroundImage="url(https://www.motortrend.com/uploads/2022/11/2023-Lamborghini-Huracan-Tecnica-004.jpg)";
+              box.style.backgroundSize="contain";
+              box.style.backgroundRepeat="no-repeat";
+            
+            }else if(car==="maruti 800"){
+              print.textContent=`Congartulation you selected car is ${car} and it is booked on ${new Date()}`;
+              print.style.color="red"
+              box.style.height="400px";
+              box.style.width="400px";
+              box.style.backgroundImage="url(https://public.carjager.com/content/2016/07/800-03-1024x768.jpeg)";
+              box.style.backgroundSize="contain";
+              box.style.backgroundRepeat="no-repeat";
+            
+            }else if(car==="tata safari"){
+              print.textContent=`Congartulation you selected car is ${car} and it is booked on ${new Date()}`;
+              print.style.color="red"
+              box.style.height="400px";
+              box.style.width="400px";
+              box.style.backgroundImage="url(https://tse1.mm.bing.net/th/id/OIP.BnclFXiXUJhASQDdpxdpaAHaEh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3)";
+              box.style.backgroundSize="contain";
+              box.style.backgroundRepeat="no-repeat";
+            
+            }
+            
+        }
+    </script>
+</body>
+</html>

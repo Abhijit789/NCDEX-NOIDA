@@ -106,15 +106,66 @@
 
 // reducer method
 
-debugger
+// debugger
 
-let number=[10,20,30,40,50];
+// let number=[10,20,30,40,50];
 
-let sum=number.reduce((acc,cEle)=>{
-    return acc+cEle;
-},0)
+// let sum=number.reduce((acc,cEle)=>{
+//     return acc+cEle;
+// },0)
 
-console.log(sum);
+// console.log(sum);
+
+// let arr=[
+//     {
+//         id:1,
+//         name:"jay",
+//         dept:"mech"
+//     },
+//     {
+//         id:2,
+//         name:"vijay",
+//         dept:"civil"
+//     },
+//     {
+//         id:3,
+//         name:"digvijay",
+//         dept:"cs"
+//     },
+//     {
+//         id:4,
+//         name:"sumeet",
+//         dept:"cs"
+//     }
+// ]
+
+// function getData(dept){
+//     let filterDep=arr.filter((cEle)=>{
+//         return cEle.dept===dept
+//     })
+//     return filterDep
+// }
+
+// console.log(getData("cs"));
+
+
+// doubt
+
+let fruits=["apple","pineapple","watermelon"];
+
+console.log(fruits.length);
+
+console.log(fruits[3]);
+
+fruits[8]="Mango";
+
+console.log(fruits.length);
+
+
+
+
+
+
 
 
 
