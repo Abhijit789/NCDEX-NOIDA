@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // promises: It is a future action which may or may not happen.
+        // Promises phases
+        // 1.pending 
+        // 2.fullfilled  
+        // 3.rejected 
+        // 4.settelled 
+        let promise1=new Promise((resolve,reject)=>{
+            let obj={
+                name:"gangadhar",
+                isCleared:true
+            }
+
+            if(obj.isCleared){
+                resolve(obj)
+            }else{
+                // reject(obj);
+                reject("sorry !! better luck next time")
+            }
+
+        })
+
+        promise1.then((resp)=>{
+              console.log(resp);
+              resp.location="Pune"
+              console.log(resp);
+              
+              
+        }).catch((resp)=>{
+            resp.isCleared=false;
+            console.log(resp);
+            
+        })
+    </script>
+</body>
+</html>

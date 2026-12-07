@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let productDeliveryCycle = new Promise((res, rej) => {
+        let product = {
+          model: "iphone 18 pro max",
+          company: "apple",
+          isAvailble: true,
+        };
+        if (product.isAvailble) {
+          res(product);
+          console.log("Product is available");
+        } else {
+          rej("product is not availble");
+        }
+      });
+
+      productDeliveryCycle.then((product) => {
+        product.isPaid = true;
+        new Promise((res, rej) => {
+          if (product.isPaid) {
+            res(product);
+
+            console.log("Payment successfull");
+          } else {
+            rej("Payment failed ! try after sometime");
+          }
+        })
+          .then((product) => {
+            product.isShipped = true;
+            new Promise((res, rej) => {
+              if (product.isShipped) {
+                res(product);
+
+                console.log("Product is successfully shipped");
+              } else {
+                rej(
+                  "Sorry for inconvience ! Your product is damaged during the shipping!!",
+                );
+              }
+            }).then((product) => {
+              product.isDelivered = true;
+              new Promise((res, rej) => {
+                if (product.isDelivered) {
+                  res(product);
+
+                  console.log(
+                    "Thank You for shopping with us ! Your product is successfully delivered!!",
+                  );
+                } else {
+                  rej(
+                    "Sorry for inconvience ! Your product is damaged during the delivery!!",
+                  );
+                }
+              })
+                .then((product) => {
+                  if (product.isDelivered) {
+                    console.log(`Congartulation for purchasing new`, product);
+                  }
+                })
+                .catch((resp) => {
+                  console.log(resp);
+                });
+            });
+          })
+          .catch((resp) => {
+            console.log(resp);
+          });
+      });
+    </script>
+  </body>
+</html>
