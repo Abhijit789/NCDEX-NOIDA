@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //     async function getPrint(){
+    //         let name="ajay";
+    //         let ename=await "sanjay";
+    //         console.log(ename);
+            
+    //         return name 
+    //     }
+    //    console.log( getPrint());
+
+    // async function getDetails(){
+    //     let name = await "rohit";
+    //     console.log(name);
+        
+    //     let ename="vijay";
+    //     console.log(ename);
+        
+
+    // }
+
+    // getDetails()
+    
+    let baseURL="https://jsonplaceholder.typicode.com/users"
+    // async function getUserDetails(){
+    //      let resp=await fetch(baseURL);//it will return promise
+    //      let data=await resp.json();
+    //      console.log(data);
+         
+
+    // }
+
+    // getUserDetails();
+
+    async function getUserDetails(){
+        try{
+            let resp=await fetch(baseURL);
+            console.log(resp);
+            if(resp.status===404){
+                throw Error("Data is not found")
+                
+            }else{
+                let data=await resp.json();
+                console.log(data);
+                
+            }
+        }catch{
+            console.log("error");
+            
+        }
+    }
+       
+    getUserDetails()
+    </script>
+</body>
+</html>
